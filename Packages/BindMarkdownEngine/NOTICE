@@ -1,0 +1,8 @@
+Bind's fork of swift-markdown-engine bundles or links the following. See FORK.md for what changed.
+
+- swift-markdown-engine — Apache-2.0 (https://github.com/nodes-app/swift-markdown-engine), base commit 2e9f872. LICENSE in this folder.
+- PageFlow — Apache-2.0. Ported: MermaidBridge, the block-diagram renderer seam and styler, and the ranged-selection reveal rule.
+- BeautifulMermaid (beautiful-mermaid-swift 1.0.4) — MIT.
+- ElkSwift (elk-swift, transitive of BeautifulMermaid) — EPL-2.0, used unmodified.
+- highlight.js — BSD-3-Clause (bundled in MarkdownEngineCodeBlocks; license in Resources/highlight.js-LICENSE.txt).
+- SwiftMath — MIT.

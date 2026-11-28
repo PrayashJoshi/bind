@@ -1,0 +1,660 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B1D000000000000000000055 /* MarkdownEngine in Frameworks */ = {isa = PBXBuildFile; productRef = B1D000000000000000000051 /* MarkdownEngine */; };
+		B1D000000000000000000056 /* MarkdownEngineCodeBlocks in Frameworks */ = {isa = PBXBuildFile; productRef = B1D000000000000000000052 /* MarkdownEngineCodeBlocks */; };
+		B1D000000000000000000057 /* MarkdownEngineLatex in Frameworks */ = {isa = PBXBuildFile; productRef = B1D000000000000000000053 /* MarkdownEngineLatex */; };
+		B1D000000000000000000058 /* MarkdownEngineMermaid in Frameworks */ = {isa = PBXBuildFile; productRef = B1D000000000000000000054 /* MarkdownEngineMermaid */; };
+		B1D000000000000000000011 /* BindMarkdownUI in Frameworks */ = {isa = PBXBuildFile; productRef = B1D000000000000000000013 /* BindMarkdownUI */; };
+		B1D000000000000000000031 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = B1D000000000000000000033 /* GRDB */; };
+		B1D000000000000000000041 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = B1D000000000000000000043 /* GRDB */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C4AD8F1B3067AA2E00ECF00B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C4AD8F053067AA2E00ECF00B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C4AD8F0C3067AA2E00ECF00B;
+			remoteInfo = Bind;
+		};
+		C4AD8F253067AA2E00ECF00B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C4AD8F053067AA2E00ECF00B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C4AD8F0C3067AA2E00ECF00B;
+			remoteInfo = Bind;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C4AD8F0D3067AA2E00ECF00B /* Bind.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bind.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4AD8F1A3067AA2E00ECF00B /* BindTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BindTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4AD8F243067AA2E00ECF00B /* BindUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BindUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C4AD8F0F3067AA2E00ECF00B /* Bind */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Bind;
+			sourceTree = "<group>";
+		};
+		C4AD8F1D3067AA2E00ECF00B /* BindTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BindTests;
+			sourceTree = "<group>";
+		};
+		C4AD8F273067AA2E00ECF00B /* BindUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BindUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C4AD8F0A3067AA2E00ECF00B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				B1D000000000000000000011 /* BindMarkdownUI in Frameworks */,
+				B1D000000000000000000055 /* MarkdownEngine in Frameworks */,
+				B1D000000000000000000056 /* MarkdownEngineCodeBlocks in Frameworks */,
+				B1D000000000000000000057 /* MarkdownEngineLatex in Frameworks */,
+				B1D000000000000000000058 /* MarkdownEngineMermaid in Frameworks */,
+				B1D000000000000000000031 /* GRDB in Frameworks */,
+			);
+		};
+		C4AD8F173067AA2E00ECF00B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				B1D000000000000000000041 /* GRDB in Frameworks */,
+			);
+		};
+		C4AD8F213067AA2E00ECF00B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C4AD8F043067AA2E00ECF00B = {
+			isa = PBXGroup;
+			children = (
+				C4AD8F0F3067AA2E00ECF00B /* Bind */,
+				C4AD8F1D3067AA2E00ECF00B /* BindTests */,
+				C4AD8F273067AA2E00ECF00B /* BindUITests */,
+				C4AD8F0E3067AA2E00ECF00B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C4AD8F0E3067AA2E00ECF00B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C4AD8F0D3067AA2E00ECF00B /* Bind.app */,
+				C4AD8F1A3067AA2E00ECF00B /* BindTests.xctest */,
+				C4AD8F243067AA2E00ECF00B /* BindUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C4AD8F0C3067AA2E00ECF00B /* Bind */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4AD8F2C3067AA2E00ECF00B /* Build configuration list for PBXNativeTarget "Bind" */;
+			buildPhases = (
+				C4AD8F093067AA2E00ECF00B /* Sources */,
+				C4AD8F0A3067AA2E00ECF00B /* Frameworks */,
+				C4AD8F0B3067AA2E00ECF00B /* Resources */,
+				B1D000000000000000000020 /* Bundle AI Backend & Prompts */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				C4AD8F0F3067AA2E00ECF00B /* Bind */,
+			);
+			name = Bind;
+			packageProductDependencies = (
+				B1D000000000000000000013 /* BindMarkdownUI */,
+				B1D000000000000000000051 /* MarkdownEngine */,
+				B1D000000000000000000052 /* MarkdownEngineCodeBlocks */,
+				B1D000000000000000000053 /* MarkdownEngineLatex */,
+				B1D000000000000000000054 /* MarkdownEngineMermaid */,
+				B1D000000000000000000033 /* GRDB */,
+			);
+			productName = Bind;
+			productReference = C4AD8F0D3067AA2E00ECF00B /* Bind.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C4AD8F193067AA2E00ECF00B /* BindTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4AD8F2F3067AA2E00ECF00B /* Build configuration list for PBXNativeTarget "BindTests" */;
+			buildPhases = (
+				C4AD8F163067AA2E00ECF00B /* Sources */,
+				C4AD8F173067AA2E00ECF00B /* Frameworks */,
+				C4AD8F183067AA2E00ECF00B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C4AD8F1C3067AA2E00ECF00B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C4AD8F1D3067AA2E00ECF00B /* BindTests */,
+			);
+			name = BindTests;
+			packageProductDependencies = (
+				B1D000000000000000000043 /* GRDB */,
+			);
+			productName = BindTests;
+			productReference = C4AD8F1A3067AA2E00ECF00B /* BindTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C4AD8F233067AA2E00ECF00B /* BindUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4AD8F323067AA2E00ECF00B /* Build configuration list for PBXNativeTarget "BindUITests" */;
+			buildPhases = (
+				C4AD8F203067AA2E00ECF00B /* Sources */,
+				C4AD8F213067AA2E00ECF00B /* Frameworks */,
+				C4AD8F223067AA2E00ECF00B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C4AD8F263067AA2E00ECF00B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C4AD8F273067AA2E00ECF00B /* BindUITests */,
+			);
+			name = BindUITests;
+			productName = BindUITests;
+			productReference = C4AD8F243067AA2E00ECF00B /* BindUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C4AD8F053067AA2E00ECF00B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					C4AD8F0C3067AA2E00ECF00B = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					C4AD8F193067AA2E00ECF00B = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = C4AD8F0C3067AA2E00ECF00B;
+					};
+					C4AD8F233067AA2E00ECF00B = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = C4AD8F0C3067AA2E00ECF00B;
+					};
+				};
+			};
+			buildConfigurationList = C4AD8F083067AA2E00ECF00B /* Build configuration list for PBXProject "Bind" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C4AD8F043067AA2E00ECF00B;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B1D000000000000000000012 /* XCLocalSwiftPackageReference "BindMarkdownUI" */,
+				B1D000000000000000000050 /* XCLocalSwiftPackageReference "BindMarkdownEngine" */,
+				B1D000000000000000000032 /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C4AD8F0E3067AA2E00ECF00B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C4AD8F0C3067AA2E00ECF00B /* Bind */,
+				C4AD8F193067AA2E00ECF00B /* BindTests */,
+				C4AD8F233067AA2E00ECF00B /* BindUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C4AD8F0B3067AA2E00ECF00B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		C4AD8F183067AA2E00ECF00B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		C4AD8F223067AA2E00ECF00B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		B1D000000000000000000020 /* Bundle AI Backend & Prompts */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle AI Backend & Prompts";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "BACKEND_SRC=\"${SRCROOT}/backend/dist/bind-backend\"\nPROMPTS_SRC=\"${SRCROOT}/backend/prompts\"\nDEST_EXEC=\"${BUILT_PRODUCTS_DIR}/${EXECUTABLE_FOLDER_PATH}/bind-backend\"\nDEST_RES=\"${BUILT_PRODUCTS_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/prompts\"\n\nif [ -f \"${BACKEND_SRC}\" ]; then\n    mkdir -p \"$(dirname \"${DEST_EXEC}\")\"\n    rm -f \"${DEST_EXEC}\"\n    cp \"${BACKEND_SRC}\" \"${DEST_EXEC}\"\n    chmod +x \"${DEST_EXEC}\"\nfi\n\nif [ -d \"${PROMPTS_SRC}\" ]; then\n    rm -rf \"${DEST_RES}\"\n    mkdir -p \"$(dirname \"${DEST_RES}\")\"\n    cp -R \"${PROMPTS_SRC}\" \"${DEST_RES}\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C4AD8F093067AA2E00ECF00B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		C4AD8F163067AA2E00ECF00B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		C4AD8F203067AA2E00ECF00B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C4AD8F1C3067AA2E00ECF00B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C4AD8F0C3067AA2E00ECF00B /* Bind */;
+			targetProxy = C4AD8F1B3067AA2E00ECF00B /* PBXContainerItemProxy */;
+		};
+		C4AD8F263067AA2E00ECF00B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C4AD8F0C3067AA2E00ECF00B /* Bind */;
+			targetProxy = C4AD8F253067AA2E00ECF00B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C4AD8F2A3067AA2E00ECF00B /* Debug configuration for PBXProject "Bind" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 5FQP7US3WH;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C4AD8F2B3067AA2E00ECF00B /* Release configuration for PBXProject "Bind" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 5FQP7US3WH;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		C4AD8F2D3067AA2E00ECF00B /* Debug configuration for PBXNativeTarget "Bind" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5FQP7US3WH;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pjoshi.Bind;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		C4AD8F2E3067AA2E00ECF00B /* Release configuration for PBXNativeTarget "Bind" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5FQP7US3WH;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pjoshi.Bind;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		C4AD8F303067AA2E00ECF00B /* Debug configuration for PBXNativeTarget "BindTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5FQP7US3WH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pjoshi.BindTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bind.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bind";
+			};
+			name = Debug;
+		};
+		C4AD8F313067AA2E00ECF00B /* Release configuration for PBXNativeTarget "BindTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5FQP7US3WH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pjoshi.BindTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bind.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bind";
+			};
+			name = Release;
+		};
+		C4AD8F333067AA2E00ECF00B /* Debug configuration for PBXNativeTarget "BindUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5FQP7US3WH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pjoshi.BindUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TEST_TARGET_NAME = Bind;
+			};
+			name = Debug;
+		};
+		C4AD8F343067AA2E00ECF00B /* Release configuration for PBXNativeTarget "BindUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5FQP7US3WH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pjoshi.BindUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TEST_TARGET_NAME = Bind;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C4AD8F083067AA2E00ECF00B /* Build configuration list for PBXProject "Bind" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4AD8F2A3067AA2E00ECF00B /* Debug configuration for PBXProject "Bind" */,
+				C4AD8F2B3067AA2E00ECF00B /* Release configuration for PBXProject "Bind" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		C4AD8F2C3067AA2E00ECF00B /* Build configuration list for PBXNativeTarget "Bind" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4AD8F2D3067AA2E00ECF00B /* Debug configuration for PBXNativeTarget "Bind" */,
+				C4AD8F2E3067AA2E00ECF00B /* Release configuration for PBXNativeTarget "Bind" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		C4AD8F2F3067AA2E00ECF00B /* Build configuration list for PBXNativeTarget "BindTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4AD8F303067AA2E00ECF00B /* Debug configuration for PBXNativeTarget "BindTests" */,
+				C4AD8F313067AA2E00ECF00B /* Release configuration for PBXNativeTarget "BindTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		C4AD8F323067AA2E00ECF00B /* Build configuration list for PBXNativeTarget "BindUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4AD8F333067AA2E00ECF00B /* Debug configuration for PBXNativeTarget "BindUITests" */,
+				C4AD8F343067AA2E00ECF00B /* Release configuration for PBXNativeTarget "BindUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B1D000000000000000000012 /* XCLocalSwiftPackageReference "BindMarkdownUI" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/BindMarkdownUI;
+		};
+		B1D000000000000000000050 /* XCLocalSwiftPackageReference "BindMarkdownEngine" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/BindMarkdownEngine;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B1D000000000000000000032 /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.11.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B1D000000000000000000013 /* BindMarkdownUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B1D000000000000000000012 /* XCLocalSwiftPackageReference "BindMarkdownUI" */;
+			productName = BindMarkdownUI;
+		};
+		B1D000000000000000000033 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B1D000000000000000000032 /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+		B1D000000000000000000043 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B1D000000000000000000032 /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+		B1D000000000000000000051 /* MarkdownEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B1D000000000000000000050 /* XCLocalSwiftPackageReference "BindMarkdownEngine" */;
+			productName = MarkdownEngine;
+		};
+		B1D000000000000000000052 /* MarkdownEngineCodeBlocks */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B1D000000000000000000050 /* XCLocalSwiftPackageReference "BindMarkdownEngine" */;
+			productName = MarkdownEngineCodeBlocks;
+		};
+		B1D000000000000000000053 /* MarkdownEngineLatex */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B1D000000000000000000050 /* XCLocalSwiftPackageReference "BindMarkdownEngine" */;
+			productName = MarkdownEngineLatex;
+		};
+		B1D000000000000000000054 /* MarkdownEngineMermaid */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B1D000000000000000000050 /* XCLocalSwiftPackageReference "BindMarkdownEngine" */;
+			productName = MarkdownEngineMermaid;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C4AD8F053067AA2E00ECF00B /* Project object */;
+	validationLevel = 1;
+}

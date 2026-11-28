@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a change or something new.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task or the problem, before any solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like Bind to do?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What do you do today?
+      description: Optional. Workarounds, other apps, or other solutions you considered.
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else?
+      description: Optional. Sketches, screenshots or links. Issues are public, so leave out personal content.

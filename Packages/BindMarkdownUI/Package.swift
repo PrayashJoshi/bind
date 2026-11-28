@@ -1,0 +1,35 @@
+// swift-tools-version:5.9
+import PackageDescription
+
+let package = Package(
+    name: "BindMarkdownUI",
+    platforms: [.macOS(.v14)],
+    products: [
+        .library(name: "BindMarkdownUI", targets: ["BindMarkdownUI"]),
+    ],
+    dependencies: [
+        .package(url: "https://github.com/raspu/Highlightr.git", from: "2.3.0"),
+        .package(url: "https://github.com/gonzalezreal/swiftui-math", from: "0.1.0"),
+        .package(url: "https://github.com/stackotter/swift-cmark-gfm", from: "1.0.2"),
+    ],
+    targets: [
+        .target(
+            name: "BindMarkdownUI",
+            dependencies: [
+                .product(name: "Highlightr", package: "Highlightr"),
+                .product(name: "SwiftUIMath", package: "swiftui-math"),
+                .product(name: "CMarkGFM", package: "swift-cmark-gfm"),
+            ],
+            // KaTeX alone, for formulas SwiftUIMath cannot draw. No CSS or fonts:
+            // it emits MathML and WebKit draws that natively. See MathFallback.swift.
+            resources: [
+                .copy("Resources/katex.min.js"),
+                .copy("Resources/katex-LICENSE.txt"),
+            ]
+        ),
+        .testTarget(
+            name: "BindMarkdownUITests",
+            dependencies: ["BindMarkdownUI"]
+        ),
+    ]
+)

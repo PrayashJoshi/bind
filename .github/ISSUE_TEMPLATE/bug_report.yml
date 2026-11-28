@@ -1,0 +1,68 @@
+name: Bug report
+description: Report something that doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Don't report security problems here. Use **Report a vulnerability** in the **Security** tab, as the security policy describes.
+
+        Issues are public. Remove API keys, tokens and personal documents from text, logs and screenshots.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Bind commit
+      description: The output of `git rev-parse --short HEAD` in your checkout.
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac
+      placeholder: "macOS 26.1, MacBook Air (M3)"
+    validations:
+      required: true
+  - type: input
+    id: xcode
+    attributes:
+      label: Xcode and Bun versions
+      description: The output of `xcodebuild -version` and `bun --version`.
+      placeholder: "Xcode 27.2 (27B52), Bun 1.3.14"
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: How did you build it?
+      options:
+        - scripts/run-bind.sh
+        - Xcode
+        - xcodebuild
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: |
+        Optional. To capture Bind's logs, run this in Terminal, then reproduce the problem:
+        `log stream --level debug --predicate 'subsystem BEGINSWITH "com.bind."'`
+        Check the output for private content before you paste it.
+      render: text

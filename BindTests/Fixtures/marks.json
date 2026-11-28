@@ -1,0 +1,17 @@
+{
+  "note_text": "Recursion needs a base case. Without one the calls never stop. Tail calls can reuse the frame.",
+  "marks": [
+    { "source": "note", "quote": "Tail calls can reuse the frame.", "intent": "revisit", "author": "user",
+      "selectors": [{ "type": "textPosition", "start": 63, "end": 94 }] },
+    { "source": "note", "quote": "Recursion needs a base case.", "intent": "explain", "author": "user",
+      "selectors": [{ "type": "textPosition", "start": 0, "end": 28 }] },
+    { "source": "note", "quote": "Without one the calls never stop.", "intent": "note", "author": "agent", "note_text": "Tie this to the stack diagram.",
+      "selectors": [{ "type": "textPosition", "start": 29, "end": 62 }] },
+    { "source": "note", "quote": "This sentence was edited away.", "intent": "revisit", "author": "user",
+      "selectors": [{ "type": "textPosition", "start": 5, "end": 35 }] },
+    { "source": "pdf", "quote": "gradient descent", "intent": "explain", "author": "user",
+      "selectors": [{ "type": "pdfPage", "index": 4, "quads": [] }] },
+    { "source": "pdf", "quote": "learning rate", "intent": "note", "author": "agent",
+      "selectors": [{ "type": "pdfPage", "index": 1, "quads": [] }] }
+  ]
+}

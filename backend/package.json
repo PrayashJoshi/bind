@@ -1,0 +1,25 @@
+{
+  "name": "@bind/backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bind AI sidecar: JSON-RPC 2.0 over stdio powered by pi-ai and pi-agent-core",
+  "type": "module",
+  "scripts": {
+    "build": "bash scripts/build-binary.sh",
+    "build:binary": "bash scripts/build-binary.sh",
+    "typecheck": "tsc --noEmit",
+    "test": "node test/protocol.test.mjs && node test/harness.test.mjs && node test/custom-providers-rpc.test.mjs && node test/fallback.test.mjs && bun test/websearch.test.ts && bun test test/custom-providers.test.ts"
+  },
+  "dependencies": {
+    "@earendil-works/pi-agent-core": "1.5.1",
+    "@earendil-works/pi-ai": "1.5.1",
+    "@earendil-works/pi-coding-agent": "1.5.1",
+    "pi-codex-search": "0.1.6",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "bun-types": "^1.3.0",
+    "typescript": "^5.7.0"
+  }
+}
